@@ -1,4 +1,4 @@
-##.NETcore Learning Project
+# .NETcore Learning Project #
 
 Link to the tutorial we followed:
 
