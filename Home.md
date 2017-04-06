@@ -1,0 +1,7 @@
+##.NETcore Learning Project
+
+Link to the tutorial we followed:
+
+
+[Tutorial](https://www.tutorialspoint.com/asp.net_core/asp.net_core_tutorial.pdf)
+
